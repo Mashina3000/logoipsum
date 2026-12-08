@@ -253,6 +253,10 @@ a {
 
 .mini-feature__image {
     height: 97px;
+    width: auto;
+    max-width: 100%;
+    align-self: center;
+    object-fit: contain;
 }
 
 .subscription {
